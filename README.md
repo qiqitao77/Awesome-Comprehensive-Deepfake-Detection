@@ -31,6 +31,7 @@
 
 ## 📰 News
 
+- **\[2026.11\]** 🔥 New: a supplementary section, [Beyond Human-centric: General AI-generated Video Detection](#-beyond-human-centric-general-ai-generated-video-detection), with 36 papers on detecting, localizing and attributing AI-generated videos in general; it is not counted in the paper total.
 - **\[2026.11\]** 🔥 New: [MOZAIC](https://arxiv.org/abs/2611.31301), an audio-video deepfake benchmark that pairs every source clip in all four real/fake video and audio combinations, testing which modality is fake, how it was made, identity, and explanation.
 - **\[2026.11\]** 🔥 New: [TwinD](https://arxiv.org/abs/2611.25935), which trains a facial deepfake detector on reconstruction twins and blob twins and generalizes from blending fakes to entire face synthesis.
 - **\[2026.11\]** 🔥 New: [ConsistencyNet](https://arxiv.org/abs/2611.21846), which detects deepfake videos from V-JEPA 2.1 prediction residuals under a consistency-margin prior (fakes are harder to predict than real videos).
@@ -131,6 +132,7 @@ Within each section, entries run from newest to oldest. Each paper appears once,
   - [Robustness Defenses](#robustness-defenses) (15)
   - [Efficiency](#efficiency) (6)
   - [Fairness and Privacy](#fairness-and-privacy) (13)
+- [🎬 Beyond Human-centric: General AI-generated Video Detection](#-beyond-human-centric-general-ai-generated-video-detection) (36)
 - [📝 Citation](#-citation)
 - [🤝 Contributing](#-contributing)
 - [📖 Relevant Surveys](#-relevant-surveys)
@@ -983,6 +985,49 @@ Within each section, entries run from newest to oldest. Each paper appears once,
 - ![MMSP 2022](https://img.shields.io/badge/MMSP-2022-7b61b8?style=flat-square) **Deepfake Detection with Data Privacy Protection** · [📄 Paper](https://ieeexplore.ieee.org/document/9949458)
 
 <p align="right"><a href="#readme-top">⬆ back to top</a></p>
+
+---
+
+## 🎬 Beyond Human-centric: General AI-generated Video Detection
+
+> **Scope note.** This supplementary section collects detection, localization and attribution work on AI-generated videos in general (scenes, objects, animation and people), where human data is less than about half of the evaluation. Work whose evaluation is mostly on people stays in the main sections above. Entries here are not counted in the paper total or in *At a Glance*. We list published papers, plus a few widely used baselines. (36 papers)
+
+- ![NeurIPS 2026](https://img.shields.io/badge/NeurIPS-2026-1f6feb?style=flat-square) 🔥 **Video Forensic Self-Descriptions: Leveraging Temporally Distributed Forensic Microstructures for Zero-Shot Detection of AI-Generated Videos** · [📄 Paper](https://neurips.cc/virtual/2026/oral/149485)
+- ![NeurIPS 2026](https://img.shields.io/badge/NeurIPS-2026-1f6feb?style=flat-square) 🔥 **BusterX: MLLM-Powered AI-Generated Video Forgery Detection and Explanation** · [📄 Paper](https://arxiv.org/abs/2505.12620) · [💻 Code](https://github.com/l8cv/BusterX)
+- ![NeurIPS 2026](https://img.shields.io/badge/NeurIPS-2026-1f6feb?style=flat-square) 🔥 **FakeParts: a New Family of AI-Generated Video Forgeries** · [📄 Paper](https://arxiv.org/abs/2508.21052) · [💻 Code](https://github.com/hi-paris/FakeParts)
+- ![NeurIPS 2026](https://img.shields.io/badge/NeurIPS-2026-1f6feb?style=flat-square) 🔥 **MixForensics: Blend Before You Encode for Generalizable AI-Generated Video Detection** · [📄 Paper](https://neurips.cc/virtual/2026/poster/154656)
+- ![NeurIPS 2026](https://img.shields.io/badge/NeurIPS-2026-1f6feb?style=flat-square) 🔥 **Rethinking the Readout: Unlocking Video Backbones for AI-Generated Video Detection** · [📄 Paper](https://arxiv.org/abs/2607.15321) · [💻 Code](https://github.com/manic-cui/Rethinking-the-readout)
+- ![NeurIPS 2026](https://img.shields.io/badge/NeurIPS-2026-1f6feb?style=flat-square) 🔥 **Temporal Slice Learning for AI-Generated Video Detection with 400× Fewer FLOPs** · [📄 Paper](https://neurips.cc/virtual/2026/poster/154604)
+- ![ECCV 2026](https://img.shields.io/badge/ECCV-2026-1f6feb?style=flat-square) 🔥 **SafeGuard: A Multi-Agent Perception-Reasoning Framework for Social-Risk AI-Generated Video Detection** · [📄 Paper](https://arxiv.org/abs/2607.03069)
+- ![ECCV 2026](https://img.shields.io/badge/ECCV-2026-1f6feb?style=flat-square) 🔥 **SPLIT: Training-Free AI-Generated and Partially Edited Video Detection via Spatial Patch-Level Incoherence and Temporal Roughness** · [📄 Paper](https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/12184.pdf) · [💻 Code](https://github.com/mldljyh/SPLIT)
+- ![ICML 2026](https://img.shields.io/badge/ICML-2026-1f6feb?style=flat-square) 🔥 **VideoVeritas: AI-Generated Video Detection via Perception Pretext Reinforcement Learning** · [📄 Paper](https://arxiv.org/abs/2602.08828)
+- ![ICML 2026](https://img.shields.io/badge/ICML-2026-1f6feb?style=flat-square) 🔥 **Hermes: An Evidence-Driven Agentic Framework for Trustworthy and Explainable AI-Generated Video Detection** · [📄 Paper](https://proceedings.mlr.press/v306/li26be.html)
+- ![ICML 2026](https://img.shields.io/badge/ICML-2026-1f6feb?style=flat-square) 🔥 **Real Data Lies: Unveiling and Closing the Quality Shortcut in Generalizable AI-Generated Video Detection** · [📄 Paper](https://proceedings.mlr.press/v306/fang26s.html) · [💻 Code](https://github.com/Umbreller-F/Real-Data-Lies)
+- ![ICML 2026](https://img.shields.io/badge/ICML-2026-1f6feb?style=flat-square) 🔥 **Beyond Pixels: Mining Compressed Domain Artifacts for Efficient AI-Generated Video Detection** · [📄 Paper](https://proceedings.mlr.press/v306/zhu26ap.html)
+- ![CVPR 2026](https://img.shields.io/badge/CVPR-2026-1f6feb?style=flat-square) 🔥 **Skyra: AI-Generated Video Detection via Grounded Artifact Reasoning** · [📄 Paper](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Skyra_AI-Generated_Video_Detection_via_Grounded_Artifact_Reasoning_CVPR_2026_paper.html) · [💻 Code](https://github.com/JoeLeelyf/Skyra)
+- ![CVPR 2026](https://img.shields.io/badge/CVPR-2026-1f6feb?style=flat-square) 🔥 **CoCoVideo: The High-Quality Commercial-Model-Based Contrastive Benchmark for AI-Generated Video Detection** · [📄 Paper](https://openaccess.thecvf.com/content/CVPR2026/html/Feng_CoCoVideo_The_High-Quality_Commercial-Model-Based_Contrastive_Benchmark_for_AI-Generated_Video_Detection_CVPR_2026_paper.html) · [💻 Code](https://github.com/DonoToT/CoCoVideo)
+- ![CVPR 2026](https://img.shields.io/badge/CVPR-2026-1f6feb?style=flat-square) 🔥 **Your One-Stop Solution for AI-Generated Video Detection** · [📄 Paper](https://openaccess.thecvf.com/content/CVPR2026/html/Ma_Your_One-Stop_Solution_for_AI-Generated_Video_Detection_CVPR_2026_paper.html)
+- ![CVPR 2026](https://img.shields.io/badge/CVPR-2026-1f6feb?style=flat-square) 🔥 **Training-free Detection of Generated Videos via Spatial-Temporal Likelihoods** · [📄 Paper](https://openaccess.thecvf.com/content/CVPR2026/html/Hayun_Training-free_Detection_of_Generated_Videos_via_Spatial-Temporal_Likelihoods_CVPR_2026_paper.html) · [💻 Code](https://github.com/OmerBenHayun/STALL)
+- ![CVPR 2026](https://img.shields.io/badge/CVPR-2026-1f6feb?style=flat-square) 🔥 **SWIFT: Sliding Window Reconstruction for Few-Shot Training-Free Generated Video Attribution** · [📄 Paper](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_SWIFT_Sliding_Window_Reconstruction_for_Few-Shot_Training-Free_Generated_Video_Attribution_CVPR_2026_paper.html) · [💻 Code](https://github.com/wangchao0708/SWIFT)
+- ![CVPR 2026](https://img.shields.io/badge/CVPR-2026-1f6feb?style=flat-square) 🔥 **FVBench: Benchmarking Deepfake Video Detection Capability of Large Multimodal Models** · [📄 Paper](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_FVBench_Benchmarking_Deepfake_Video_Detection_Capability_of_Large_Multimodal_Models_CVPR_2026_paper.html)
+- ![CVPR 2026](https://img.shields.io/badge/CVPR-2026-1f6feb?style=flat-square) 🔥 **VMD-FACT: A New Video Dataset and MLLM-based method for Detecting Realistic AI-Generated Video Misinformation** · [📄 Paper](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_VMD-FACT_A_New_Video_Dataset_and_MLLM-based_method_for_Detecting_CVPR_2026_paper.html)
+- ![ICLR 2026](https://img.shields.io/badge/ICLR-2026-1f6feb?style=flat-square) 🔥 **VidGuard-R1: AI-Generated Video Detection and Explanation via Reasoning MLLMs and RL** · [📄 Paper](https://proceedings.iclr.cc/paper_files/paper/2026/hash/b00ef390dcd5f147fd7c5c2bb35f09be-Abstract-Conference.html)
+- ![ICLR 2026](https://img.shields.io/badge/ICLR-2026-1f6feb?style=flat-square) 🔥 **Preserving Forgery Artifacts: AI-Generated Video Detection at Native Scale** · [📄 Paper](https://openreview.net/forum?id=XD43lfRCg6)
+- ![AAAI 2026](https://img.shields.io/badge/AAAI-2026-1f6feb?style=flat-square) 🔥 **GenVidBench: A 6-Million Benchmark for AI-Generated Video Detection** · [📄 Paper](https://ojs.aaai.org/index.php/AAAI/article/view/38587) · [💻 Code](https://github.com/genvidbench/GenVidBench)
+- ![ACL Findings 2026](https://img.shields.io/badge/ACL%20Findings-2026-1f6feb?style=flat-square) 🔥 **Detecting AI-Generated Video: A Vision-Language Dual-View Survey** · [📄 Paper](https://aclanthology.org/2026.findings-acl.1613/)
+- ![WACV 2026](https://img.shields.io/badge/WACV-2026-7b61b8?style=flat-square) 🔥 **SVD-Det: A Lightweight Framework for Video Forgery Detection Using Semantic and Visual Defect Cues** · [📄 Paper](https://wacv.thecvf.com/virtual/2026/poster/925)
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Antiphony: A Dual-Process Agent for Deepfake Video Detection with Real-Video Calibration** · [📄 Paper](https://arxiv.org/abs/2611.29999)
+- ![NeurIPS 2025](https://img.shields.io/badge/NeurIPS-2025-1f6feb?style=flat-square) **Physics-Driven Spatiotemporal Modeling for AI-Generated Video Detection** · [📄 Paper](https://arxiv.org/abs/2510.08073) · [💻 Code](https://github.com/ZSHsh98/NSG-VD)
+- ![NeurIPS 2025](https://img.shields.io/badge/NeurIPS-2025-1f6feb?style=flat-square) **AI-Generated Video Detection via Perceptual Straightening** · [📄 Paper](https://arxiv.org/abs/2507.00583) · [💻 Code](https://github.com/ChristianInterno/ReStraV)
+- ![NeurIPS 2025](https://img.shields.io/badge/NeurIPS-2025-1f6feb?style=flat-square) **Seeing What Matters: Generalizable AI-generated Video Detection with Forensic-Oriented Augmentation** · [📄 Paper](https://proceedings.neurips.cc/paper_files/paper/2025/hash/25e92e33ac8c35fd49f394c37f21b6da-Abstract-Conference.html) · [💻 Code](https://github.com/grip-unina/WaveRep-SyntheticVideoDetection)
+- ![ICCV 2025](https://img.shields.io/badge/ICCV-2025-1f6feb?style=flat-square) **D3: Training-Free AI-Generated Video Detection Using Second-Order Features** · [📄 Paper](https://openaccess.thecvf.com/content/ICCV2025/html/Zheng_D3_Training-Free_AI-Generated_Video_Detection_Using_Second-Order_Features_ICCV_2025_paper.html) · [💻 Code](https://github.com/Zig-HS/D3)
+- ![ACM MM 2025](https://img.shields.io/badge/ACM%20MM-2025-1f6feb?style=flat-square) **AEGIS: Authenticity Evaluation Benchmark for AI-Generated Video Sequences** · [📄 Paper](https://arxiv.org/abs/2508.10771)
+- ![NeurIPS 2024](https://img.shields.io/badge/NeurIPS-2024-1f6feb?style=flat-square) **On Learning Multi-Modal Forgery Representation for Diffusion Generated Video Detection** · [📄 Paper](https://arxiv.org/abs/2410.23623) · [💻 Code](https://github.com/SparkleXFantasy/MM-Det)
+- ![CVPRW 2024](https://img.shields.io/badge/CVPRW-2024-8a8f98?style=flat-square) **Beyond Deepfake Images: Detecting AI-Generated Videos** · [📄 Paper](https://openaccess.thecvf.com/content/CVPR2024W/WMF/papers/Vahdati_Beyond_Deepfake_Images_Detecting_AI-Generated_Videos_CVPRW_2024_paper.pdf)
+- ![CVPRW 2024](https://img.shields.io/badge/CVPRW-2024-8a8f98?style=flat-square) **Turns Out I'm Not Real: Towards Robust Detection of AI-Generated Videos** · [📄 Paper](https://arxiv.org/abs/2406.09601)
+- ![PRCV 2024](https://img.shields.io/badge/PRCV-2024-7b61b8?style=flat-square) **AI-Generated Video Detection via Spatio-Temporal Anomaly Learning** · [📄 Paper](https://arxiv.org/abs/2403.16638)
+- ![arXiv 2024](https://img.shields.io/badge/arXiv-2024-b31b1b?style=flat-square) **DeMamba: AI-Generated Video Detection on Million-Scale GenVideo Benchmark** · [📄 Paper](https://arxiv.org/abs/2405.19707) · [💻 Code](https://github.com/chenhaoxing/DeMamba)
+- ![arXiv 2024](https://img.shields.io/badge/arXiv-2024-b31b1b?style=flat-square) **Detecting AI-Generated Video via Frame Consistency** · [📄 Paper](https://arxiv.org/abs/2402.02085)
 
 ---
 
