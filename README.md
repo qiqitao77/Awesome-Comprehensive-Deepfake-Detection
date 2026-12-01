@@ -5,7 +5,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![arXiv](https://img.shields.io/badge/arXiv-2406.06965-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2406.06965)
-[![Papers](https://img.shields.io/badge/papers-672-1f6feb?style=flat-square)](#contents)
+[![Papers](https://img.shields.io/badge/papers-673-1f6feb?style=flat-square)](#contents)
 [![Stars](https://img.shields.io/github/stars/qiqitao77/Awesome-Comprehensive-Deepfake-Detection?style=flat-square&color=f5c518)](https://github.com/qiqitao77/Awesome-Comprehensive-Deepfake-Detection/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/qiqitao77/Awesome-Comprehensive-Deepfake-Detection?style=flat-square)](https://github.com/qiqitao77/Awesome-Comprehensive-Deepfake-Detection/commits/main)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-2e8b57?style=flat-square)](#-contributing)
@@ -31,6 +31,7 @@
 
 ## 📰 News
 
+- **\[2026.12\]** 🔥 New: [When Stillness Looks Fake](https://arxiv.org/abs/2611.38821), a study showing that 14 of 16 released deepfake detectors give real people higher fake scores when their mouth barely moves, a bias traced to FaceForensics++ that also lets lip-motion edits evade detection.
 - **\[2026.12\]** 🔥 New: [EwF](https://arxiv.org/abs/2611.35875), which turns a frozen off-the-shelf deepfake detector's spatial feature map into forensic tokens for a multimodal LLM, adding natural-language explanations without losing detection ability.
 - **\[2026.12\]** 🔥 New: [STFlow](https://arxiv.org/abs/2611.35885), a CLIP-based face forgery detector whose spatial and temporal adapters exchange forgery evidence with CLIP through bidirectional message flow.
 - **\[2026.12\]** 🔥 New: [DeepFake-MIX](https://arxiv.org/abs/2611.35896), a benchmark of 26 recent forgery methods plus real-world social-media deepfakes, with an analysis of why detectors fail in the wild (lighting, head pose, emotion and platform post-processing).
@@ -82,7 +83,7 @@
 | ⚖️ [Robustness Defenses](#robustness-defenses) | 15 | 2026 |
 | ⚖️ [Efficiency](#efficiency) | 6 | 2026 |
 | ⚖️ [Fairness and Privacy](#fairness-and-privacy) | 13 | 2026 |
-| 📚 [Benchmarks and Evaluation Studies](#benchmarks-and-evaluation-studies) | 50 | 2027 |
+| 📚 [Benchmarks and Evaluation Studies](#benchmarks-and-evaluation-studies) | 51 | 2027 |
 
 Badge colors: ![](https://img.shields.io/badge/-main%20conference-1f6feb?style=flat-square) ![](https://img.shields.io/badge/-journal-2e8b57?style=flat-square) ![](https://img.shields.io/badge/-other%20venue-7b61b8?style=flat-square) ![](https://img.shields.io/badge/-workshop-8a8f98?style=flat-square) ![](https://img.shields.io/badge/-preprint-b31b1b?style=flat-square) &nbsp; 🔥 marks 2026 papers.
 
@@ -234,6 +235,7 @@ Within each section, entries run from newest to oldest. Each paper appears once,
 - ![ACM MM 2026](https://img.shields.io/badge/ACM%20MM-2026-1f6feb?style=flat-square) 🔥 **Explainable Deepfake Detection Challenge** · [📄 Paper](https://arxiv.org/abs/2607.21007) `Explainable`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **MOZAIC: An Audio-Video Deepfake Benchmark for Telling What Is Fake** · [📄 Paper](https://arxiv.org/abs/2611.31301) · [💻 Code](https://github.com/VectorInstitute/mozaic) · [🤗 Dataset](https://huggingface.co/datasets/vector-institute/Mozaic) `Audio-Visual` `Explainable`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Why Does Deepfake Detection Fail in the Real World? A Comprehensive Study and Dataset** · [📄 Paper](https://arxiv.org/abs/2611.35896)
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **When Stillness Looks Fake: Mouth Dynamics Bias in Deepfake Detection** · [📄 Paper](https://arxiv.org/abs/2611.38821)
 - ![arXiv 2025](https://img.shields.io/badge/arXiv-2025-b31b1b?style=flat-square) **LLMs Are Not Yet Ready for Deepfake Image Detection** · [📄 Paper](https://arxiv.org/abs/2506.10474)
 - ![Visual Intelligence 2025](https://img.shields.io/badge/Visual%20Intelligence-2025-2e8b57?style=flat-square) **SHIELD: An Evaluation Benchmark for Face Spoofing and Forgery Detection with Multimodal Large Language Models** · [📄 Paper](https://arxiv.org/abs/2402.04178) · [💻 Code](https://github.com/laiyingxin2/SHIELD)
 - ![arXiv 2025](https://img.shields.io/badge/arXiv-2025-b31b1b?style=flat-square) **Can Multi-Modal (Reasoning) LLMs Work as Deepfake Detectors** · [📄 Paper](https://arxiv.org/pdf/2503.20084)
