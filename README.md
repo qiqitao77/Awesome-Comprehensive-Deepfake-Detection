@@ -5,7 +5,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![arXiv](https://img.shields.io/badge/arXiv-2406.06965-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2406.06965)
-[![Papers](https://img.shields.io/badge/papers-668-1f6feb?style=flat-square)](#contents)
+[![Papers](https://img.shields.io/badge/papers-669-1f6feb?style=flat-square)](#contents)
 [![Stars](https://img.shields.io/github/stars/qiqitao77/Awesome-Comprehensive-Deepfake-Detection?style=flat-square&color=f5c518)](https://github.com/qiqitao77/Awesome-Comprehensive-Deepfake-Detection/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/qiqitao77/Awesome-Comprehensive-Deepfake-Detection?style=flat-square)](https://github.com/qiqitao77/Awesome-Comprehensive-Deepfake-Detection/commits/main)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-2e8b57?style=flat-square)](#-contributing)
@@ -31,6 +31,7 @@
 
 ## 📰 News
 
+- **\[2026.12\]** 🔥 New: [ICSA](https://arxiv.org/abs/2611.35425), which adapts multiple source-trained face forgery detectors to unseen forgeries using only unlabeled target data, through reliability-weighted collaborative distillation.
 - **\[2026.11\]** 🔥 New: a supplementary section, [Beyond Human-centric: General AI-generated Video Detection](#-beyond-human-centric-general-ai-generated-video-detection), with 36 papers on detecting, localizing and attributing AI-generated videos in general; it is not counted in the paper total.
 - **\[2026.11\]** 🔥 New: [MOZAIC](https://arxiv.org/abs/2611.31301), an audio-video deepfake benchmark that pairs every source clip in all four real/fake video and audio combinations, testing which modality is fake, how it was made, identity, and explanation.
 - **\[2026.11\]** 🔥 New: [TwinD](https://arxiv.org/abs/2611.25935), which trains a facial deepfake detector on reconstruction twins and blob twins and generalizes from blending fakes to entire face synthesis.
@@ -60,7 +61,7 @@
 | 🔍 [Fully Synthetic Human-centric Video](#fully-synthetic-human-centric-video) | 3 | 2026 |
 | 🧭 [Foundation Model Adaptation](#foundation-model-adaptation) | 45 | 2027 |
 | 🧭 [Disentanglement, Debiasing and Representation Learning](#disentanglement-debiasing-and-representation-learning) | 56 | 2026 |
-| 🧭 [Domain and Test-time Adaptation, Open-set Detection and Attribution](#domain-and-test-time-adaptation-open-set-detection-and-attribution) | 30 | 2026 |
+| 🧭 [Domain and Test-time Adaptation, Open-set Detection and Attribution](#domain-and-test-time-adaptation-open-set-detection-and-attribution) | 31 | 2026 |
 | 🧩 [Explainable and Reasoning-based Detection](#explainable-and-reasoning-based-detection) | 42 | 2026 |
 | 🧩 [Continual and Incremental Detection](#continual-and-incremental-detection) | 16 | 2026 |
 | 🧩 [Sequential Manipulation Detection](#sequential-manipulation-detection) | 8 | 2025 |
@@ -110,7 +111,7 @@ Within each section, entries run from newest to oldest. Each paper appears once,
 - [🧭 Generalization Strategies](#-generalization-strategies)
   - [Foundation Model Adaptation](#foundation-model-adaptation) (45)
   - [Disentanglement, Debiasing and Representation Learning](#disentanglement-debiasing-and-representation-learning) (56)
-  - [Domain and Test-time Adaptation, Open-set Detection and Attribution](#domain-and-test-time-adaptation-open-set-detection-and-attribution) (30)
+  - [Domain and Test-time Adaptation, Open-set Detection and Attribution](#domain-and-test-time-adaptation-open-set-detection-and-attribution) (31)
 - [🧩 Detection Tasks and Settings](#-detection-tasks-and-settings)
   - [Explainable and Reasoning-based Detection](#explainable-and-reasoning-based-detection) (42)
   - [Continual and Incremental Detection](#continual-and-incremental-detection) (16)
@@ -559,6 +560,7 @@ Within each section, entries run from newest to oldest. Each paper appears once,
 - ![TIP 2026](https://img.shields.io/badge/TIP-2026-2e8b57?style=flat-square) 🔥 **Unsupervised Domain Adaptation-Based Cross-Type Deepfake Image Detection** · [📄 Paper](https://doi.org/10.1109/TIP.2026.3685445) · [💻 Code](https://github.com/QinQin741/DTA-DFA-DA-model)
 - ![TCSVT 2026](https://img.shields.io/badge/TCSVT-2026-2e8b57?style=flat-square) 🔥 **Open-Set Deepfake Detection: A Parameter-Efficient Adaptation Method with Forgery Style Mixture** · [📄 Paper](https://arxiv.org/abs/2408.12791v1)
 - ![FG 2026](https://img.shields.io/badge/FG-2026-7b61b8?style=flat-square) 🔥 **Open Set Face Forgery Detection via Dual-Level Evidence Collection** · [📄 Paper](https://arxiv.org/pdf/2512.04331) · [💻 Code](https://github.com/zhyczy/DLED)
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Iterative Collaborative Source-free Adaptation for Unseen Face Forgery Detection** · [📄 Paper](https://arxiv.org/abs/2611.35425)
 - ![ICCV 2025](https://img.shields.io/badge/ICCV-2025-1f6feb?style=flat-square) **FakeRadar:Probing Forgery Outliers to Detect Unknown Deepfake Videos** · [📄 Paper](https://arxiv.org/pdf/2512.14601)
 - ![IJCAI 2025](https://img.shields.io/badge/IJCAI-2025-1f6feb?style=flat-square) **THINK TWICE BEFORE ADAPTATION: IMPROVING ADAPTABILITY OF DEEPFAKE DETECTION VIA ONLINE TEST-TIME ADAPTATION** · [📄 Paper](https://arxiv.org/pdf/2505.18787)
 - ![ACM MM 2025](https://img.shields.io/badge/ACM%20MM-2025-1f6feb?style=flat-square) **Towards Open-world Generalized Deepfake Detection: General Feature Extraction via Unsupervised Domain Adaptation** · [📄 Paper](https://doi.org/10.1145/3746027.3755495)
