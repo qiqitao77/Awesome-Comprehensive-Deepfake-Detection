@@ -5,7 +5,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![arXiv](https://img.shields.io/badge/arXiv-2406.06965-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2406.06965)
-[![Papers](https://img.shields.io/badge/papers-669-1f6feb?style=flat-square)](#contents)
+[![Papers](https://img.shields.io/badge/papers-672-1f6feb?style=flat-square)](#contents)
 [![Stars](https://img.shields.io/github/stars/qiqitao77/Awesome-Comprehensive-Deepfake-Detection?style=flat-square&color=f5c518)](https://github.com/qiqitao77/Awesome-Comprehensive-Deepfake-Detection/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/qiqitao77/Awesome-Comprehensive-Deepfake-Detection?style=flat-square)](https://github.com/qiqitao77/Awesome-Comprehensive-Deepfake-Detection/commits/main)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-2e8b57?style=flat-square)](#-contributing)
@@ -31,6 +31,9 @@
 
 ## 📰 News
 
+- **\[2026.12\]** 🔥 New: [EwF](https://arxiv.org/abs/2611.35875), which turns a frozen off-the-shelf deepfake detector's spatial feature map into forensic tokens for a multimodal LLM, adding natural-language explanations without losing detection ability.
+- **\[2026.12\]** 🔥 New: [STFlow](https://arxiv.org/abs/2611.35885), a CLIP-based face forgery detector whose spatial and temporal adapters exchange forgery evidence with CLIP through bidirectional message flow.
+- **\[2026.12\]** 🔥 New: [DeepFake-MIX](https://arxiv.org/abs/2611.35896), a benchmark of 26 recent forgery methods plus real-world social-media deepfakes, with an analysis of why detectors fail in the wild (lighting, head pose, emotion and platform post-processing).
 - **\[2026.12\]** 🔥 New: [ICSA](https://arxiv.org/abs/2611.35425), which adapts multiple source-trained face forgery detectors to unseen forgeries using only unlabeled target data, through reliability-weighted collaborative distillation.
 - **\[2026.11\]** 🔥 New: a supplementary section, [Beyond Human-centric: General AI-generated Video Detection](#-beyond-human-centric-general-ai-generated-video-detection), with 36 papers on detecting, localizing and attributing AI-generated videos in general; it is not counted in the paper total.
 - **\[2026.11\]** 🔥 New: [MOZAIC](https://arxiv.org/abs/2611.31301), an audio-video deepfake benchmark that pairs every source clip in all four real/fake video and audio combinations, testing which modality is fake, how it was made, identity, and explanation.
@@ -59,10 +62,10 @@
 | 🔍 [Identity and Facial Semantic Consistency](#identity-and-facial-semantic-consistency) | 33 | 2026 |
 | 🔍 [Synthetic Training Data and Forgery Augmentation](#synthetic-training-data-and-forgery-augmentation) | 28 | 2026 |
 | 🔍 [Fully Synthetic Human-centric Video](#fully-synthetic-human-centric-video) | 3 | 2026 |
-| 🧭 [Foundation Model Adaptation](#foundation-model-adaptation) | 45 | 2027 |
+| 🧭 [Foundation Model Adaptation](#foundation-model-adaptation) | 46 | 2027 |
 | 🧭 [Disentanglement, Debiasing and Representation Learning](#disentanglement-debiasing-and-representation-learning) | 56 | 2026 |
 | 🧭 [Domain and Test-time Adaptation, Open-set Detection and Attribution](#domain-and-test-time-adaptation-open-set-detection-and-attribution) | 31 | 2026 |
-| 🧩 [Explainable and Reasoning-based Detection](#explainable-and-reasoning-based-detection) | 42 | 2026 |
+| 🧩 [Explainable and Reasoning-based Detection](#explainable-and-reasoning-based-detection) | 43 | 2026 |
 | 🧩 [Continual and Incremental Detection](#continual-and-incremental-detection) | 16 | 2026 |
 | 🧩 [Sequential Manipulation Detection](#sequential-manipulation-detection) | 8 | 2025 |
 | 🧩 [Localization and Grounding](#localization-and-grounding) | 28 | 2026 |
@@ -79,7 +82,7 @@
 | ⚖️ [Robustness Defenses](#robustness-defenses) | 15 | 2026 |
 | ⚖️ [Efficiency](#efficiency) | 6 | 2026 |
 | ⚖️ [Fairness and Privacy](#fairness-and-privacy) | 13 | 2026 |
-| 📚 [Benchmarks and Evaluation Studies](#benchmarks-and-evaluation-studies) | 49 | 2027 |
+| 📚 [Benchmarks and Evaluation Studies](#benchmarks-and-evaluation-studies) | 50 | 2027 |
 
 Badge colors: ![](https://img.shields.io/badge/-main%20conference-1f6feb?style=flat-square) ![](https://img.shields.io/badge/-journal-2e8b57?style=flat-square) ![](https://img.shields.io/badge/-other%20venue-7b61b8?style=flat-square) ![](https://img.shields.io/badge/-workshop-8a8f98?style=flat-square) ![](https://img.shields.io/badge/-preprint-b31b1b?style=flat-square) &nbsp; 🔥 marks 2026 papers.
 
@@ -109,11 +112,11 @@ Within each section, entries run from newest to oldest. Each paper appears once,
   - [Synthetic Training Data and Forgery Augmentation](#synthetic-training-data-and-forgery-augmentation) (28)
   - [Fully Synthetic Human-centric Video](#fully-synthetic-human-centric-video) (3)
 - [🧭 Generalization Strategies](#-generalization-strategies)
-  - [Foundation Model Adaptation](#foundation-model-adaptation) (45)
+  - [Foundation Model Adaptation](#foundation-model-adaptation) (46)
   - [Disentanglement, Debiasing and Representation Learning](#disentanglement-debiasing-and-representation-learning) (56)
   - [Domain and Test-time Adaptation, Open-set Detection and Attribution](#domain-and-test-time-adaptation-open-set-detection-and-attribution) (31)
 - [🧩 Detection Tasks and Settings](#-detection-tasks-and-settings)
-  - [Explainable and Reasoning-based Detection](#explainable-and-reasoning-based-detection) (42)
+  - [Explainable and Reasoning-based Detection](#explainable-and-reasoning-based-detection) (43)
   - [Continual and Incremental Detection](#continual-and-incremental-detection) (16)
   - [Sequential Manipulation Detection](#sequential-manipulation-detection) (8)
   - [Localization and Grounding](#localization-and-grounding) (28)
@@ -230,6 +233,7 @@ Within each section, entries run from newest to oldest. Each paper appears once,
 - ![ACM MM 2026](https://img.shields.io/badge/ACM%20MM-2026-1f6feb?style=flat-square) 🔥 **Listening Deepfake Detection: A New Perspective Beyond Speaking-Centric Forgery Analysis** · [📄 Paper](https://arxiv.org/abs/2604.12650) `Audio-Visual`
 - ![ACM MM 2026](https://img.shields.io/badge/ACM%20MM-2026-1f6feb?style=flat-square) 🔥 **Explainable Deepfake Detection Challenge** · [📄 Paper](https://arxiv.org/abs/2607.21007) `Explainable`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **MOZAIC: An Audio-Video Deepfake Benchmark for Telling What Is Fake** · [📄 Paper](https://arxiv.org/abs/2611.31301) · [💻 Code](https://github.com/VectorInstitute/mozaic) · [🤗 Dataset](https://huggingface.co/datasets/vector-institute/Mozaic) `Audio-Visual` `Explainable`
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Why Does Deepfake Detection Fail in the Real World? A Comprehensive Study and Dataset** · [📄 Paper](https://arxiv.org/abs/2611.35896)
 - ![arXiv 2025](https://img.shields.io/badge/arXiv-2025-b31b1b?style=flat-square) **LLMs Are Not Yet Ready for Deepfake Image Detection** · [📄 Paper](https://arxiv.org/abs/2506.10474)
 - ![Visual Intelligence 2025](https://img.shields.io/badge/Visual%20Intelligence-2025-2e8b57?style=flat-square) **SHIELD: An Evaluation Benchmark for Face Spoofing and Forgery Detection with Multimodal Large Language Models** · [📄 Paper](https://arxiv.org/abs/2402.04178) · [💻 Code](https://github.com/laiyingxin2/SHIELD)
 - ![arXiv 2025](https://img.shields.io/badge/arXiv-2025-b31b1b?style=flat-square) **Can Multi-Modal (Reasoning) LLMs Work as Deepfake Detectors** · [📄 Paper](https://arxiv.org/pdf/2503.20084)
@@ -467,6 +471,7 @@ Within each section, entries run from newest to oldest. Each paper appears once,
 - ![PR 2026](https://img.shields.io/badge/PR-2026-2e8b57?style=flat-square) 🔥 **Improving face forgery detection via hierarchical mixture of experts and fine-grained visual-text alignment** · [📄 Paper](https://doi.org/10.1016/j.patcog.2026.113939)
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Venus-DefakerOne2: A Vision-Forensics Foundation Model with Broader Coverage** · [📄 Paper](https://arxiv.org/abs/2610.37918) · [💻 Code](https://github.com/inclusionAI/DefakerOne2) `General AIGI`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **PairCLIP-SWA: Similarity-Guided Balancing and Stochastic Weight Averaging for Generalized Deepfake Image Detection with OpenCLIP** · [📄 Paper](https://arxiv.org/abs/2610.37874)
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Spatiotemporal Message Flow Adapter for Generalizable Face Forgery Detection** · [📄 Paper](https://arxiv.org/abs/2611.35885)
 - ![ICDF2C 2025](https://img.shields.io/badge/ICDF2C-2025-7b61b8?style=flat-square) **Deepfake Forensics Adapter: A Dual-Stream Network for Generalizable Deepfake Detection** · [📄 Paper](https://arxiv.org/pdf/2603.01450) · [💻 Code](https://github.com/Liao330/DFA)
 - ![arXiv 2025](https://img.shields.io/badge/arXiv-2025-b31b1b?style=flat-square) **Revisiting Simple Baselines for In-The-Wild Deepfake Detection** · [📄 Paper](https://arxiv.org/pdf/2509.04150) · [💻 Code](https://github.com/Deepfake-Detection-KKO/deepfake-detection)
 - ![CVPR 2025](https://img.shields.io/badge/CVPR-2025-1f6feb?style=flat-square) **Towards More General Video-based Deepfake Detection through Facial Component Guided Adaptation for Foundation Model** · [📄 Paper](https://openaccess.thecvf.com/content/CVPR2025/papers/Han_Towards_More_General_Video-based_Deepfake_Detection_through_Facial_Component_Guided_CVPR_2025_paper.pdf) · [💻 Code](https://github.com/aiiu-lab/DFD-FCG)
@@ -612,6 +617,7 @@ Within each section, entries run from newest to oldest. Each paper appears once,
 - ![ACM MMW 2026](https://img.shields.io/badge/ACM%20MMW-2026-8a8f98?style=flat-square) 🔥 **Metric-Aligned Group Relative Policy Optimization for Explainable Deepfake Detection** · [📄 Paper](https://arxiv.org/abs/2611.14436) `Explainable`
 - ![ACM MM 2026](https://img.shields.io/badge/ACM%20MM-2026-1f6feb?style=flat-square) 🔥 **MSU Team at the Explainable Deepfake Detection Challenge 2026: Grounded Artifact Evidence for Deepfake Detection** · [📄 Paper](https://doi.org/10.1145/3767308.3838609)
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **FaceJev: Direct Visual Decisions for Face Forgery Detection** · [📄 Paper](https://arxiv.org/abs/2611.21604) `Explainable`
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Explaining Without Forgetting: Bridging Off-the-Shelf Detectors with a Multimodal LLM for Explainable Deepfake Detection** · [📄 Paper](https://arxiv.org/abs/2611.35875)
 - ![ACM MM 2025](https://img.shields.io/badge/ACM%20MM-2025-1f6feb?style=flat-square) **From Prediction to Explanation: Multimodal, Explainable, and Class (Real/Fake) Interactive Deepfake Detection Framework for Non-Expert Users** · [📄 Paper](https://zenodo.org/records/15198666)
 - ![arXiv 2025](https://img.shields.io/badge/arXiv-2025-b31b1b?style=flat-square) **Fake-in-Facext: Towards Fine-Grained Explainable DeepFake Analysis** · [📄 Paper](https://arxiv.org/pdf/2510.20531)
 - ![ICMLW 2025](https://img.shields.io/badge/ICMLW-2025-8a8f98?style=flat-square) **Visual Language Models as Zero-Shot Deepfake Detectors** · [📄 Paper](https://arxiv.org/pdf/2507.22469)
