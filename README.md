@@ -5,7 +5,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![arXiv](https://img.shields.io/badge/arXiv-2406.06965-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2406.06965)
-[![Papers](https://img.shields.io/badge/papers-676-1f6feb?style=flat-square)](#contents)
+[![Papers](https://img.shields.io/badge/papers-677-1f6feb?style=flat-square)](#contents)
 [![Stars](https://img.shields.io/github/stars/qiqitao77/Awesome-Comprehensive-Deepfake-Detection?style=flat-square&color=f5c518)](https://github.com/qiqitao77/Awesome-Comprehensive-Deepfake-Detection/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/qiqitao77/Awesome-Comprehensive-Deepfake-Detection?style=flat-square)](https://github.com/qiqitao77/Awesome-Comprehensive-Deepfake-Detection/commits/main)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-2e8b57?style=flat-square)](#-contributing)
@@ -31,6 +31,7 @@
 
 ## 📰 News
 
+- **\[2026.12\]** 🔥 New: [GLoFA](https://arxiv.org/abs/2612.19530), which fuses CLIP and V-JEPA 2.1 representations through expert routing and aligns the token-similarity structure of paired frames from the same video for more stable cross-dataset video deepfake detection.
 - **\[2026.12\]** 🔥 New: [ConFD](https://arxiv.org/abs/2612.24462), a concept-bottleneck face forgery detector built on FF-Concept (5,271 polarity-aware forensic concepts in 507 evidence groups) that reasons from concept to evidence group to class and lets experts inspect and correct the evidence.
 - **\[2026.12\]** 🔥 New: [CFD-RR](https://arxiv.org/abs/2612.18270), a rehearsal-free continual facial deepfake detector that represents each image by its similarity to fixed real-face anchors, with HQFD, a high-resolution benchmark of six StyleGAN and diffusion face generators.
 - **\[2026.12\]** 🔥 New: [FairTalking-Bench](https://arxiv.org/abs/2611.38010), a demographically balanced talking-head deepfake benchmark (26,676 videos from 8 diffusion, 3DMM, GAN and flow-matching generators across 48 race, gender and age subgroups) with zero-shot, fairness, cross-generator and identity-paired protocols.
@@ -66,7 +67,7 @@
 | 🔍 [Identity and Facial Semantic Consistency](#identity-and-facial-semantic-consistency) | 33 | 2026 |
 | 🔍 [Synthetic Training Data and Forgery Augmentation](#synthetic-training-data-and-forgery-augmentation) | 28 | 2026 |
 | 🔍 [Fully Synthetic Human-centric Video](#fully-synthetic-human-centric-video) | 3 | 2026 |
-| 🧭 [Foundation Model Adaptation](#foundation-model-adaptation) | 46 | 2027 |
+| 🧭 [Foundation Model Adaptation](#foundation-model-adaptation) | 47 | 2027 |
 | 🧭 [Disentanglement, Debiasing and Representation Learning](#disentanglement-debiasing-and-representation-learning) | 56 | 2026 |
 | 🧭 [Domain and Test-time Adaptation, Open-set Detection and Attribution](#domain-and-test-time-adaptation-open-set-detection-and-attribution) | 31 | 2026 |
 | 🧩 [Explainable and Reasoning-based Detection](#explainable-and-reasoning-based-detection) | 44 | 2026 |
@@ -116,7 +117,7 @@ Within each section, entries run from newest to oldest. Each paper appears once,
   - [Synthetic Training Data and Forgery Augmentation](#synthetic-training-data-and-forgery-augmentation) (28)
   - [Fully Synthetic Human-centric Video](#fully-synthetic-human-centric-video) (3)
 - [🧭 Generalization Strategies](#-generalization-strategies)
-  - [Foundation Model Adaptation](#foundation-model-adaptation) (46)
+  - [Foundation Model Adaptation](#foundation-model-adaptation) (47)
   - [Disentanglement, Debiasing and Representation Learning](#disentanglement-debiasing-and-representation-learning) (56)
   - [Domain and Test-time Adaptation, Open-set Detection and Attribution](#domain-and-test-time-adaptation-open-set-detection-and-attribution) (31)
 - [🧩 Detection Tasks and Settings](#-detection-tasks-and-settings)
@@ -478,6 +479,7 @@ Within each section, entries run from newest to oldest. Each paper appears once,
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Venus-DefakerOne2: A Vision-Forensics Foundation Model with Broader Coverage** · [📄 Paper](https://arxiv.org/abs/2610.37918) · [💻 Code](https://github.com/inclusionAI/DefakerOne2) `General AIGI`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **PairCLIP-SWA: Similarity-Guided Balancing and Stochastic Weight Averaging for Generalized Deepfake Image Detection with OpenCLIP** · [📄 Paper](https://arxiv.org/abs/2610.37874)
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Spatiotemporal Message Flow Adapter for Generalizable Face Forgery Detection** · [📄 Paper](https://arxiv.org/abs/2611.35885)
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Two Views, One Truth: Dual Visual Representation for Video Deepfake Detection** · [📄 Paper](https://arxiv.org/abs/2612.19530)
 - ![ICDF2C 2025](https://img.shields.io/badge/ICDF2C-2025-7b61b8?style=flat-square) **Deepfake Forensics Adapter: A Dual-Stream Network for Generalizable Deepfake Detection** · [📄 Paper](https://arxiv.org/pdf/2603.01450) · [💻 Code](https://github.com/Liao330/DFA)
 - ![arXiv 2025](https://img.shields.io/badge/arXiv-2025-b31b1b?style=flat-square) **Revisiting Simple Baselines for In-The-Wild Deepfake Detection** · [📄 Paper](https://arxiv.org/pdf/2509.04150) · [💻 Code](https://github.com/Deepfake-Detection-KKO/deepfake-detection)
 - ![CVPR 2025](https://img.shields.io/badge/CVPR-2025-1f6feb?style=flat-square) **Towards More General Video-based Deepfake Detection through Facial Component Guided Adaptation for Foundation Model** · [📄 Paper](https://openaccess.thecvf.com/content/CVPR2025/papers/Han_Towards_More_General_Video-based_Deepfake_Detection_through_Facial_Component_Guided_CVPR_2025_paper.pdf) · [💻 Code](https://github.com/aiiu-lab/DFD-FCG)
