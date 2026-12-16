@@ -5,7 +5,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![arXiv](https://img.shields.io/badge/arXiv-2406.06965-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2406.06965)
-[![Papers](https://img.shields.io/badge/papers-675-1f6feb?style=flat-square)](#contents)
+[![Papers](https://img.shields.io/badge/papers-676-1f6feb?style=flat-square)](#contents)
 [![Stars](https://img.shields.io/github/stars/qiqitao77/Awesome-Comprehensive-Deepfake-Detection?style=flat-square&color=f5c518)](https://github.com/qiqitao77/Awesome-Comprehensive-Deepfake-Detection/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/qiqitao77/Awesome-Comprehensive-Deepfake-Detection?style=flat-square)](https://github.com/qiqitao77/Awesome-Comprehensive-Deepfake-Detection/commits/main)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-2e8b57?style=flat-square)](#-contributing)
@@ -31,6 +31,7 @@
 
 ## 📰 News
 
+- **\[2026.12\]** 🔥 New: [ConFD](https://arxiv.org/abs/2612.24462), a concept-bottleneck face forgery detector built on FF-Concept (5,271 polarity-aware forensic concepts in 507 evidence groups) that reasons from concept to evidence group to class and lets experts inspect and correct the evidence.
 - **\[2026.12\]** 🔥 New: [CFD-RR](https://arxiv.org/abs/2612.18270), a rehearsal-free continual facial deepfake detector that represents each image by its similarity to fixed real-face anchors, with HQFD, a high-resolution benchmark of six StyleGAN and diffusion face generators.
 - **\[2026.12\]** 🔥 New: [FairTalking-Bench](https://arxiv.org/abs/2611.38010), a demographically balanced talking-head deepfake benchmark (26,676 videos from 8 diffusion, 3DMM, GAN and flow-matching generators across 48 race, gender and age subgroups) with zero-shot, fairness, cross-generator and identity-paired protocols.
 - **\[2026.12\]** 🔥 New: [When Stillness Looks Fake](https://arxiv.org/abs/2611.38821), a study showing that 14 of 16 released deepfake detectors give real people higher fake scores when their mouth barely moves, a bias traced to FaceForensics++ that also lets lip-motion edits evade detection.
@@ -68,7 +69,7 @@
 | 🧭 [Foundation Model Adaptation](#foundation-model-adaptation) | 46 | 2027 |
 | 🧭 [Disentanglement, Debiasing and Representation Learning](#disentanglement-debiasing-and-representation-learning) | 56 | 2026 |
 | 🧭 [Domain and Test-time Adaptation, Open-set Detection and Attribution](#domain-and-test-time-adaptation-open-set-detection-and-attribution) | 31 | 2026 |
-| 🧩 [Explainable and Reasoning-based Detection](#explainable-and-reasoning-based-detection) | 43 | 2026 |
+| 🧩 [Explainable and Reasoning-based Detection](#explainable-and-reasoning-based-detection) | 44 | 2026 |
 | 🧩 [Continual and Incremental Detection](#continual-and-incremental-detection) | 17 | 2026 |
 | 🧩 [Sequential Manipulation Detection](#sequential-manipulation-detection) | 8 | 2025 |
 | 🧩 [Localization and Grounding](#localization-and-grounding) | 28 | 2026 |
@@ -119,7 +120,7 @@ Within each section, entries run from newest to oldest. Each paper appears once,
   - [Disentanglement, Debiasing and Representation Learning](#disentanglement-debiasing-and-representation-learning) (56)
   - [Domain and Test-time Adaptation, Open-set Detection and Attribution](#domain-and-test-time-adaptation-open-set-detection-and-attribution) (31)
 - [🧩 Detection Tasks and Settings](#-detection-tasks-and-settings)
-  - [Explainable and Reasoning-based Detection](#explainable-and-reasoning-based-detection) (43)
+  - [Explainable and Reasoning-based Detection](#explainable-and-reasoning-based-detection) (44)
   - [Continual and Incremental Detection](#continual-and-incremental-detection) (17)
   - [Sequential Manipulation Detection](#sequential-manipulation-detection) (8)
   - [Localization and Grounding](#localization-and-grounding) (28)
@@ -623,6 +624,7 @@ Within each section, entries run from newest to oldest. Each paper appears once,
 - ![ACM MM 2026](https://img.shields.io/badge/ACM%20MM-2026-1f6feb?style=flat-square) 🔥 **MSU Team at the Explainable Deepfake Detection Challenge 2026: Grounded Artifact Evidence for Deepfake Detection** · [📄 Paper](https://doi.org/10.1145/3767308.3838609)
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **FaceJev: Direct Visual Decisions for Face Forgery Detection** · [📄 Paper](https://arxiv.org/abs/2611.21604) `Explainable`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Explaining Without Forgetting: Bridging Off-the-Shelf Detectors with a Multimodal LLM for Explainable Deepfake Detection** · [📄 Paper](https://arxiv.org/abs/2611.35875)
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **ConFD: Concept-Driven Deepfake Detection** · [📄 Paper](https://arxiv.org/abs/2612.24462)
 - ![ACM MM 2025](https://img.shields.io/badge/ACM%20MM-2025-1f6feb?style=flat-square) **From Prediction to Explanation: Multimodal, Explainable, and Class (Real/Fake) Interactive Deepfake Detection Framework for Non-Expert Users** · [📄 Paper](https://zenodo.org/records/15198666)
 - ![arXiv 2025](https://img.shields.io/badge/arXiv-2025-b31b1b?style=flat-square) **Fake-in-Facext: Towards Fine-Grained Explainable DeepFake Analysis** · [📄 Paper](https://arxiv.org/pdf/2510.20531)
 - ![ICMLW 2025](https://img.shields.io/badge/ICMLW-2025-8a8f98?style=flat-square) **Visual Language Models as Zero-Shot Deepfake Detectors** · [📄 Paper](https://arxiv.org/pdf/2507.22469)
