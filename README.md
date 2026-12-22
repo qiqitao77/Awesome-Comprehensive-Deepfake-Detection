@@ -31,6 +31,7 @@
 
 ## 📰 News
 
+- **\[2026.12\]** 🔥 New (AIGV appendix): [BiTRA](https://arxiv.org/abs/2612.34654) (ICLR 2027), which traces the weakness of MLLM-based detectors on image-to-video samples to early-frame causal attention bias and re-aligns attention with later-emerging artifacts through a cross-attention artifact pathway and a temporal attention smoother.
 - **\[2026.12\]** 🔥 New: [What a Deepfake Score Does Not Tell You](https://arxiv.org/abs/2612.30036), a same-source four-arm protocol (original, pipeline-only, self-swap, identity swap) that evaluates 29 released detectors and shows that processing alone raises forgery scores and that every primary checkpoint separates identity swaps from originals more easily than from self-swaps.
 - **\[2026.12\]** 🔥 New: [GLoFA](https://arxiv.org/abs/2612.19530), which fuses CLIP and V-JEPA 2.1 representations through expert routing and aligns the token-similarity structure of paired frames from the same video for more stable cross-dataset video deepfake detection.
 - **\[2026.12\]** 🔥 New: [ConFD](https://arxiv.org/abs/2612.24462), a concept-bottleneck face forgery detector built on FF-Concept (5,271 polarity-aware forensic concepts in 507 evidence groups) that reasons from concept to evidence group to class and lets experts inspect and correct the evidence.
@@ -142,7 +143,7 @@ Within each section, entries run from newest to oldest. Each paper appears once,
   - [Robustness Defenses](#robustness-defenses) (15)
   - [Efficiency](#efficiency) (6)
   - [Fairness and Privacy](#fairness-and-privacy) (13)
-- [🎬 Beyond Human-centric: General AI-generated Video Detection](#-beyond-human-centric-general-ai-generated-video-detection) (36)
+- [🎬 Beyond Human-centric: General AI-generated Video Detection](#-beyond-human-centric-general-ai-generated-video-detection) (37)
 - [📝 Citation](#-citation)
 - [🤝 Contributing](#-contributing)
 - [📖 Relevant Surveys](#-relevant-surveys)
@@ -1012,6 +1013,7 @@ Within each section, entries run from newest to oldest. Each paper appears once,
 
 > **Scope note.** This supplementary section collects detection, localization and attribution work on AI-generated videos in general (scenes, objects, animation and people), where human data is less than about half of the evaluation. Work whose evaluation is mostly on people stays in the main sections above. Entries here are not counted in the paper total or in *At a Glance*. We list published papers, plus a few widely used baselines. (36 papers)
 
+- ![ICLR 2027](https://img.shields.io/badge/ICLR-2027-1f6feb?style=flat-square) 🔥 **Attention Meets Artifacts: Bi-level Temporal Re-Alignment for AIGV Detection** · [📄 Paper](https://arxiv.org/abs/2612.34654)
 - ![NeurIPS 2026](https://img.shields.io/badge/NeurIPS-2026-1f6feb?style=flat-square) 🔥 **Video Forensic Self-Descriptions: Leveraging Temporally Distributed Forensic Microstructures for Zero-Shot Detection of AI-Generated Videos** · [📄 Paper](https://neurips.cc/virtual/2026/oral/149485)
 - ![NeurIPS 2026](https://img.shields.io/badge/NeurIPS-2026-1f6feb?style=flat-square) 🔥 **BusterX: MLLM-Powered AI-Generated Video Forgery Detection and Explanation** · [📄 Paper](https://arxiv.org/abs/2505.12620) · [💻 Code](https://github.com/l8cv/BusterX)
 - ![NeurIPS 2026](https://img.shields.io/badge/NeurIPS-2026-1f6feb?style=flat-square) 🔥 **FakeParts: a New Family of AI-Generated Video Forgeries** · [📄 Paper](https://arxiv.org/abs/2508.21052) · [💻 Code](https://github.com/hi-paris/FakeParts)
