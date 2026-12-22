@@ -5,7 +5,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![arXiv](https://img.shields.io/badge/arXiv-2406.06965-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2406.06965)
-[![Papers](https://img.shields.io/badge/papers-679-1f6feb?style=flat-square)](#contents)
+[![Papers](https://img.shields.io/badge/papers-680-1f6feb?style=flat-square)](#contents)
 [![Stars](https://img.shields.io/github/stars/qiqitao77/Awesome-Comprehensive-Deepfake-Detection?style=flat-square&color=f5c518)](https://github.com/qiqitao77/Awesome-Comprehensive-Deepfake-Detection/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/qiqitao77/Awesome-Comprehensive-Deepfake-Detection?style=flat-square)](https://github.com/qiqitao77/Awesome-Comprehensive-Deepfake-Detection/commits/main)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-2e8b57?style=flat-square)](#-contributing)
@@ -31,6 +31,7 @@
 
 ## 📰 News
 
+- **\[2026.12\]** 🔥 New: [EASSA](https://arxiv.org/abs/2612.32159), which treats forgery-generation sources as training environments, learns environment-specific local subspaces aligned with a shared subspace under a weak IRM penalty, and keeps only the shared projection at inference for cross-dataset deepfake detection.
 - **\[2026.12\]** 🔥 New: [DiTCloak](https://arxiv.org/abs/2612.32968) (ICLR 2027), which protects facial identity against personalized DiT-based text-to-image synthesis by aligning VAE latents, diffusion predictions, token relations and multi-head attention of protected portraits toward a target anchor.
 - **\[2026.12\]** 🔥 New (AIGV appendix): [BiTRA](https://arxiv.org/abs/2612.34654) (ICLR 2027), which traces the weakness of MLLM-based detectors on image-to-video samples to early-frame causal attention bias and re-aligns attention with later-emerging artifacts through a cross-attention artifact pathway and a temporal attention smoother.
 - **\[2026.12\]** 🔥 New: [What a Deepfake Score Does Not Tell You](https://arxiv.org/abs/2612.30036), a same-source four-arm protocol (original, pipeline-only, self-swap, identity swap) that evaluates 29 released detectors and shows that processing alone raises forgery scores and that every primary checkpoint separates identity swaps from originals more easily than from self-swaps.
@@ -71,7 +72,7 @@
 | 🔍 [Synthetic Training Data and Forgery Augmentation](#synthetic-training-data-and-forgery-augmentation) | 28 | 2026 |
 | 🔍 [Fully Synthetic Human-centric Video](#fully-synthetic-human-centric-video) | 3 | 2026 |
 | 🧭 [Foundation Model Adaptation](#foundation-model-adaptation) | 47 | 2027 |
-| 🧭 [Disentanglement, Debiasing and Representation Learning](#disentanglement-debiasing-and-representation-learning) | 56 | 2026 |
+| 🧭 [Disentanglement, Debiasing and Representation Learning](#disentanglement-debiasing-and-representation-learning) | 57 | 2026 |
 | 🧭 [Domain and Test-time Adaptation, Open-set Detection and Attribution](#domain-and-test-time-adaptation-open-set-detection-and-attribution) | 31 | 2026 |
 | 🧩 [Explainable and Reasoning-based Detection](#explainable-and-reasoning-based-detection) | 44 | 2026 |
 | 🧩 [Continual and Incremental Detection](#continual-and-incremental-detection) | 17 | 2026 |
@@ -121,7 +122,7 @@ Within each section, entries run from newest to oldest. Each paper appears once,
   - [Fully Synthetic Human-centric Video](#fully-synthetic-human-centric-video) (3)
 - [🧭 Generalization Strategies](#-generalization-strategies)
   - [Foundation Model Adaptation](#foundation-model-adaptation) (47)
-  - [Disentanglement, Debiasing and Representation Learning](#disentanglement-debiasing-and-representation-learning) (56)
+  - [Disentanglement, Debiasing and Representation Learning](#disentanglement-debiasing-and-representation-learning) (57)
   - [Domain and Test-time Adaptation, Open-set Detection and Attribution](#domain-and-test-time-adaptation-open-set-detection-and-attribution) (31)
 - [🧩 Detection Tasks and Settings](#-detection-tasks-and-settings)
   - [Explainable and Reasoning-based Detection](#explainable-and-reasoning-based-detection) (44)
@@ -522,6 +523,7 @@ Within each section, entries run from newest to oldest. Each paper appears once,
 - ![TIFS 2026](https://img.shields.io/badge/TIFS-2026-2e8b57?style=flat-square) 🔥 **Dual-Granularity Contrastive Learning for DeepFake Detection** · [📄 Paper](https://doi.org/10.1109/TIFS.2026.3653569)
 - ![TCSVT 2026](https://img.shields.io/badge/TCSVT-2026-2e8b57?style=flat-square) 🔥 **Adaptive Consensus Multi-Teacher Distillation for Generalizable Face Forgery Detection** · [📄 Paper](https://doi.org/10.1109/tcsvt.2026.3668432)
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Beyond Shortcut Learning: Hierarchical Spatial Prototype Regularization for Face Forgery Detection** · [📄 Paper](https://arxiv.org/abs/2610.29442)
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **EASSA: Environment-Adaptive Shared Subspace Alignment for Generalizable Deepfake Detection** · [📄 Paper](https://arxiv.org/abs/2612.32159)
 - ![TIP 2025](https://img.shields.io/badge/TIP-2025-2e8b57?style=flat-square) **ED4: Explicit Data-level Debiasing for Deepfake Detection** · [📄 Paper](https://doi.org/10.1109/TIP.2025.3588323) · [💻 Code](https://github.com/beautyremain/ED4)
 - ![CVPR 2025](https://img.shields.io/badge/CVPR-2025-1f6feb?style=flat-square) **FreqDebias: Towards Generalizable Deepfake Detection via Consistency-Driven Frequency Debiasing** · [📄 Paper](https://openaccess.thecvf.com/content/CVPR2025/papers/Kashiani_FreqDebias_Towards_Generalizable_Deepfake_Detection_via_Consistency-Driven_Frequency_Debiasing_CVPR_2025_paper.pdf)
 - ![MIPR 2025](https://img.shields.io/badge/MIPR-2025-7b61b8?style=flat-square) **Robust AI-Generated Face Detection with Imbalanced Data** · [📄 Paper](https://arxiv.org/pdf/2505.02182) · [💻 Code](https://github.com/Purdue-M2/SP_CUP)
