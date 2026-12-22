@@ -5,7 +5,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![arXiv](https://img.shields.io/badge/arXiv-2406.06965-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2406.06965)
-[![Papers](https://img.shields.io/badge/papers-678-1f6feb?style=flat-square)](#contents)
+[![Papers](https://img.shields.io/badge/papers-679-1f6feb?style=flat-square)](#contents)
 [![Stars](https://img.shields.io/github/stars/qiqitao77/Awesome-Comprehensive-Deepfake-Detection?style=flat-square&color=f5c518)](https://github.com/qiqitao77/Awesome-Comprehensive-Deepfake-Detection/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/qiqitao77/Awesome-Comprehensive-Deepfake-Detection?style=flat-square)](https://github.com/qiqitao77/Awesome-Comprehensive-Deepfake-Detection/commits/main)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-2e8b57?style=flat-square)](#-contributing)
@@ -31,6 +31,7 @@
 
 ## 📰 News
 
+- **\[2026.12\]** 🔥 New: [DiTCloak](https://arxiv.org/abs/2612.32968) (ICLR 2027), which protects facial identity against personalized DiT-based text-to-image synthesis by aligning VAE latents, diffusion predictions, token relations and multi-head attention of protected portraits toward a target anchor.
 - **\[2026.12\]** 🔥 New (AIGV appendix): [BiTRA](https://arxiv.org/abs/2612.34654) (ICLR 2027), which traces the weakness of MLLM-based detectors on image-to-video samples to early-frame causal attention bias and re-aligns attention with later-emerging artifacts through a cross-attention artifact pathway and a temporal attention smoother.
 - **\[2026.12\]** 🔥 New: [What a Deepfake Score Does Not Tell You](https://arxiv.org/abs/2612.30036), a same-source four-arm protocol (original, pipeline-only, self-swap, identity swap) that evaluates 29 released detectors and shows that processing alone raises forgery scores and that every primary checkpoint separates identity swaps from originals more easily than from self-swaps.
 - **\[2026.12\]** 🔥 New: [GLoFA](https://arxiv.org/abs/2612.19530), which fuses CLIP and V-JEPA 2.1 representations through expert routing and aligns the token-similarity structure of paired frames from the same video for more stable cross-dataset video deepfake detection.
@@ -82,7 +83,7 @@
 | 🎙️ [Audio-Visual: Self-supervised Representation](#audio-visual-self-supervised-representation) | 8 | 2026 |
 | 🎙️ [Text-Visual Manipulation Detection](#text-visual-manipulation-detection) | 16 | 2026 |
 | 🛡️ [Watermarking and Fingerprinting](#watermarking-and-fingerprinting) | 35 | 2026 |
-| 🛡️ [Disruption and Anti-forgery](#disruption-and-anti-forgery) | 66 | 2026 |
+| 🛡️ [Disruption and Anti-forgery](#disruption-and-anti-forgery) | 67 | 2027 |
 | ⚖️ [Adversarial Evasion](#adversarial-evasion) | 17 | 2026 |
 | ⚖️ [Anti-forensics and Trace Removal](#anti-forensics-and-trace-removal) | 11 | 2024 |
 | ⚖️ [Backdoor Attacks](#backdoor-attacks) | 4 | 2025 |
@@ -135,7 +136,7 @@ Within each section, entries run from newest to oldest. Each paper appears once,
   - [Text-Visual Manipulation Detection](#text-visual-manipulation-detection) (16)
 - [🛡️ Proactive Defense](#-proactive-defense)
   - [Watermarking and Fingerprinting](#watermarking-and-fingerprinting) (35)
-  - [Disruption and Anti-forgery](#disruption-and-anti-forgery) (66)
+  - [Disruption and Anti-forgery](#disruption-and-anti-forgery) (67)
 - [⚖️ Trustworthy Detection](#-trustworthy-detection)
   - [Adversarial Evasion](#adversarial-evasion) (17)
   - [Anti-forensics and Trace Removal](#anti-forensics-and-trace-removal) (11)
@@ -848,6 +849,7 @@ Within each section, entries run from newest to oldest. Each paper appears once,
 
 ### Disruption and Anti-forgery
 
+- ![ICLR 2027](https://img.shields.io/badge/ICLR-2027-1f6feb?style=flat-square) 🔥 **DiTCloak: Protecting Facial Privacy Against Personalized Text-to-Image Diffusion Transformers via Unlearnable Examples** · [📄 Paper](https://arxiv.org/abs/2612.32968) · [💻 Code](https://github.com/wxldragon/DiTCloak)
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Can Tainted Pixels Expose Deepfake Videos?** · [📄 Paper](https://arxiv.org/pdf/2608.27492)
 - ![CVPR Findings 2026](https://img.shields.io/badge/CVPR%20Findings-2026-1f6feb?style=flat-square) 🔥 **Phantom: A Unified Face-Swap Deepfake Protection Framework with Latent and Spatial Constraints** · [📄 Paper](https://arxiv.org/pdf/2606.31703)
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **ID-Eraser:ProactiveDefenseAgainstFaceSwappingviaIdentity Perturbation** · [📄 Paper](https://arxiv.org/pdf/2604.21465)
