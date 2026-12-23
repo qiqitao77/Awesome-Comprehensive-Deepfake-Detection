@@ -5,7 +5,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![arXiv](https://img.shields.io/badge/arXiv-2406.06965-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2406.06965)
-[![Papers](https://img.shields.io/badge/papers-680-1f6feb?style=flat-square)](#contents)
+[![Papers](https://img.shields.io/badge/papers-681-1f6feb?style=flat-square)](#contents)
 [![Stars](https://img.shields.io/github/stars/qiqitao77/Awesome-Comprehensive-Deepfake-Detection?style=flat-square&color=f5c518)](https://github.com/qiqitao77/Awesome-Comprehensive-Deepfake-Detection/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/qiqitao77/Awesome-Comprehensive-Deepfake-Detection?style=flat-square)](https://github.com/qiqitao77/Awesome-Comprehensive-Deepfake-Detection/commits/main)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-2e8b57?style=flat-square)](#-contributing)
@@ -31,6 +31,7 @@
 
 ## 📰 News
 
+- **\[2026.12\]** 🔥 New: [ISCMark](https://arxiv.org/abs/2612.36707), the first proactive deepfake forensics watermark for image semantic communication, which simulates semantic transmission with frozen diffusion surrogates so that watermarks survive both ISC reconstruction and subsequent face manipulation.
 - **\[2026.12\]** 🔥 New: [EASSA](https://arxiv.org/abs/2612.32159), which treats forgery-generation sources as training environments, learns environment-specific local subspaces aligned with a shared subspace under a weak IRM penalty, and keeps only the shared projection at inference for cross-dataset deepfake detection.
 - **\[2026.12\]** 🔥 New: [DiTCloak](https://arxiv.org/abs/2612.32968) (ICLR 2027), which protects facial identity against personalized DiT-based text-to-image synthesis by aligning VAE latents, diffusion predictions, token relations and multi-head attention of protected portraits toward a target anchor.
 - **\[2026.12\]** 🔥 New (AIGV appendix): [BiTRA](https://arxiv.org/abs/2612.34654) (ICLR 2027), which traces the weakness of MLLM-based detectors on image-to-video samples to early-frame causal attention bias and re-aligns attention with later-emerging artifacts through a cross-attention artifact pathway and a temporal attention smoother.
@@ -83,7 +84,7 @@
 | 🎙️ [Audio-Visual: Cross-modal Consistency and Matching](#audio-visual-cross-modal-consistency-and-matching) | 18 | 2026 |
 | 🎙️ [Audio-Visual: Self-supervised Representation](#audio-visual-self-supervised-representation) | 8 | 2026 |
 | 🎙️ [Text-Visual Manipulation Detection](#text-visual-manipulation-detection) | 16 | 2026 |
-| 🛡️ [Watermarking and Fingerprinting](#watermarking-and-fingerprinting) | 35 | 2026 |
+| 🛡️ [Watermarking and Fingerprinting](#watermarking-and-fingerprinting) | 36 | 2026 |
 | 🛡️ [Disruption and Anti-forgery](#disruption-and-anti-forgery) | 67 | 2027 |
 | ⚖️ [Adversarial Evasion](#adversarial-evasion) | 17 | 2026 |
 | ⚖️ [Anti-forensics and Trace Removal](#anti-forensics-and-trace-removal) | 11 | 2024 |
@@ -136,7 +137,7 @@ Within each section, entries run from newest to oldest. Each paper appears once,
   - [Audio-Visual: Self-supervised Representation](#audio-visual-self-supervised-representation) (8)
   - [Text-Visual Manipulation Detection](#text-visual-manipulation-detection) (16)
 - [🛡️ Proactive Defense](#-proactive-defense)
-  - [Watermarking and Fingerprinting](#watermarking-and-fingerprinting) (35)
+  - [Watermarking and Fingerprinting](#watermarking-and-fingerprinting) (36)
   - [Disruption and Anti-forgery](#disruption-and-anti-forgery) (67)
 - [⚖️ Trustworthy Detection](#-trustworthy-detection)
   - [Adversarial Evasion](#adversarial-evasion) (17)
@@ -825,6 +826,7 @@ Within each section, entries run from newest to oldest. Each paper appears once,
 - ![NeurIPS 2026](https://img.shields.io/badge/NeurIPS-2026-1f6feb?style=flat-square) 🔥 **Face Deepfake-aware Recovery via Semantic-driven Facial Representation-based Watermarking** · [📄 Paper](https://neurips.cc/virtual/2026/poster/152471)
 - ![ACM MM 2026](https://img.shields.io/badge/ACM%20MM-2026-1f6feb?style=flat-square) 🔥 **High-Fidelity Face Content Recovery via Tamper-Resilient Versatile Watermarking** · [📄 Paper](https://doi.org/10.1145/3767308.3835208)
 - ![ACM MM 2026](https://img.shields.io/badge/ACM%20MM-2026-1f6feb?style=flat-square) 🔥 **LAVA: Layered Audio-Visual Anti-tampering Watermarking for Robust Deepfake Detection and Localization** · [📄 Paper](https://doi.org/10.1145/3767308.3836262) `Audio-Visual`
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **ISCMark: Semantic-Guided Watermarking for Proactive Deepfake Forensics in Image Semantic Communication** · [📄 Paper](https://arxiv.org/abs/2612.36707)
 - ![arXiv 2025](https://img.shields.io/badge/arXiv-2025-b31b1b?style=flat-square) **Towards Generalized Proactive Defense against Face Swapping with Contour-Hybrid Watermark** · [📄 Paper](https://arxiv.org/pdf/2505.19081)
 - ![SPL 2025](https://img.shields.io/badge/SPL-2025-2e8b57?style=flat-square) **Big Brother is Watching: Proactive Deepfake Detection via Learnable Hidden Face** · [📄 Paper](https://arxiv.org/abs/2504.11309)
 - ![ACM MM 2025](https://img.shields.io/badge/ACM%20MM-2025-1f6feb?style=flat-square) **FractalForensics: Proactive Deepfake Detection and Localization via Fractal Watermarks** · [📄 Paper](https://arxiv.org/pdf/2504.09451)
